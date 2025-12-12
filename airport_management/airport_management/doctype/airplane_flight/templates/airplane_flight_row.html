@@ -1,0 +1,26 @@
+<div class="card shadow-sm mb-4" style="border-radius: 10px;">
+    <div class="card-body">
+        <!-- Airline Name -->
+        <h5 class="card-title fw-semibold mb-1">
+            {{ doc.airline }}
+        </h5>
+
+        <!-- Route -->
+        <div class="text-muted mb-2" style="font-size: 14px;">
+            {{ doc.source_airport_code }} → {{ doc.destination_airport_code }}
+        </div>
+		
+        <!-- Date, Time & Duration -->
+        <div class="text-secondary mb-3" style="font-size: 13px;">
+            {{ frappe.format_date(doc.date_of_departure, "d MMMM, YYYY") }}
+            | {{ doc.time_of_departure }}
+            | {{ frappe.utils.format_duration(doc.duration) }}
+        </div>
+
+        <!-- View Flight Button -->
+        <a href="{{ doc.route }}" style="font-size: 14px; color: #0d6efd;">
+            View Flight
+        </a>
+    </div>
+</div>
+<!-- this is a sample default list template -->
