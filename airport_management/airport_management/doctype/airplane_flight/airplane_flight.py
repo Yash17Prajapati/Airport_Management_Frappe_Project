@@ -7,5 +7,6 @@ from frappe.website.website_generator import WebsiteGenerator
 
 
 class AirplaneFlight(WebsiteGenerator):
-	def after_submit(self):
-		self.status="Completed"
+	def on_submit(self):
+		if(self.status!='Completed'):
+			self.status="Completed"

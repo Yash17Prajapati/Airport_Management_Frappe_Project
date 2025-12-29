@@ -52,7 +52,7 @@
    "link_fieldname": "airline"
   }
  ],
- "modified": "2025-12-12 15:21:06.037531",
+ "modified": "2025-12-22 16:18:04.256410",
  "modified_by": "Administrator",
  "module": "Airport Management",
  "name": "Airline",
@@ -67,9 +67,36 @@
    "print": 1,
    "read": 1,
    "report": 1,
-   "role": "System Manager",
+   "role": "Airport Authority Personnel",
    "share": 1,
    "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fleet Manager",
+   "share": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Travel Agent",
+   "share": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Flight Crew Member",
+   "share": 1
   }
  ],
  "row_format": "Dynamic",

@@ -6,7 +6,6 @@
     <title>Show-me</title>
 </head>
 <body>
-    <div style="width: 500px; height: 500px; background-color:{{ color }}"></div>
-
+    <div style="width: 500px; height: 500px; background-color: {{ frappe.form_dict.color if frappe.form_dict.color else 'black' }};"></div>
 </body>
 </html>
